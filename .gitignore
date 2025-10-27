@@ -1,0 +1,19 @@
+# Configuration to ignore large files, model artifacts, and environment files.
+
+# 1. LARGE DATA FILE (CRITICAL: Prevents GitHub rejection)
+creditcard.csv
+
+# 2. MODEL ARTIFACTS
+# Ignore all saved model and scaler files.
+*.joblib
+
+# 3. PYTHON ENVIRONMENT / CACHE
+# Ignore the virtual environment folder (if you use one)
+venv/
+env/
+# Ignore compiled Python files and cache directories
+__pycache__/
+*.pyc
+
+# 4. SYSTEM FILES
+.DS_Store
